@@ -50,7 +50,7 @@ A comprehensive collection of Jupyter Notebooks covering fundamental and advance
 ### 1. Clone the Repository
 ```bash
 git clone (https://github.com/adhil-pc/DSA-practice)
-cd <your-repo-name>
+cd DSA-practice
 ```
 
 ### 2. Set Up Virtual Environment (Optional)
