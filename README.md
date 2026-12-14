@@ -1,4 +1,4 @@
-# Data Structures & Algorithms (DSA) in Python
+# Data Structures & Algorithms (DSA) in Python.
 
 A comprehensive collection of Jupyter Notebooks covering fundamental and advanced **Data Structures and Algorithms** implemented in Python. This repository is organized into foundational concepts (Part 1) and linear/non-linear data structures & sorting (Part 2), alongside practice problems.
 
